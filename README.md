@@ -29,5 +29,5 @@ order U, R, F, D, L, B); the solver writes `solution.txt` with a move string
 in half-turn metric notation.
 
 On the kit's 10 practice cubes it finds solutions of 18-20 moves
-(mean 19.4) in about 22 seconds total including table generation,
+(mean 19.3) in about 34 seconds total including table generation,
 byte-identical across repeated runs.

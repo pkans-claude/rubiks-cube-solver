@@ -261,7 +261,7 @@ const pruneCornerSlice = pruneTable(40320, 24, 0, 0, cornerMove, slicePermMove, 
 const pruneUdSlice = pruneTable(40320, 24, 0, 0, udEdgeMove, slicePermMove, 10);
 
 // ---------- search ----------
-const NODE_BUDGET = 2_000_000;
+const NODE_BUDGET = 3_500_000;
 let nodes = 0;
 
 function phase2Search(corner: number, ud: number, sp: number, bound: number,
